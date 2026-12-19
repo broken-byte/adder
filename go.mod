@@ -1,4 +1,4 @@
-module github.com/broken-byte/adder
+module github.com/broken-byte/adder/v2
 
 go 1.26.0
 
