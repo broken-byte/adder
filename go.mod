@@ -1,3 +1,3 @@
-module github.com/broken-byte/ch10-exercise
+module github.com/broken-byte/adder
 
-go 1.27.5
+go 1.26.0
